@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1796999859 source:c:\users\vikas\documents\c++ projects\huffmancompressor\huffman.cpp
+	"Huffman.h"
+	<queue>
+	<algorithm>
+	<iostream>
+
+1775062198 c:\users\vikas\documents\c++ projects\huffmancompressor\huffman.h
+	"Node.h"
+	<unordered_map>
+	<vector>
+	<string>
+	<fstream>
+
+1775062180 c:\users\vikas\documents\c++ projects\huffmancompressor\node.h
+
+1797000022 source:c:\users\vikas\documents\c++ projects\huffmancompressor\main.cpp
+	"Huffman.h"
+	<iostream>
+	<fstream>
+	<unordered_map>
+	<vector>
+	<string>
+	<filesystem>
+
