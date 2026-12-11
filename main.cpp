@@ -5,6 +5,7 @@
 #include <vector>
 #include <string>
 #include<filesystem>
+#include <cstdlib>
 using namespace std;
 
 string text;
@@ -119,22 +120,43 @@ void compressionStat(){
 }
 int main() {
     int ch;
-    while(true){
-        cout<<"\t\t\t==========HUFFMAN FILE COMPRESSION AND DECOMPRESSION TOOL==========\n\n";
-        cout<<"1. SELECT FILE FOR COMPRESSION\n";
-        cout<<"2. COMPRESSION STATISTICS\n";
-        cout<<"3. DECOMPRESS THE FILE\n\n";
+    while(true)
+    {
+        system("cls");
 
-        cout<<"Enter Your Choice :";
-        cin>>ch;
+        cout << "\t\t\t==========HUFFMAN FILE COMPRESSION AND DECOMPRESSION TOOL==========\n\n";
+        cout << "1. SELECT FILE FOR COMPRESSION\n";
+        cout << "2. COMPRESSION STATISTICS\n";
+        cout << "3. DECOMPRESS THE FILE\n";
+        cout << "4. EXIT\n\n";
 
-        switch(ch){
-            case 1: compression(); break;
-            case 2: compressionStat(); break;
-            case 3: decompression(); break;
-            default : cout<<"Invalid Choice\n";
+        cout << "Enter Your Choice: ";
+        cin >> ch;
+
+        switch(ch)
+        {
+            case 1:
+                compression();
+                break;
+
+            case 2:
+                compressionStat();
+                break;
+
+            case 3:
+                decompression();
+                break;
+
+            case 4:
+                exit(0);
+
+            default:
+                cout << "Invalid Choice\n";
         }
-    }
 
-    return 0;
+        cout << "\nPress Enter to continue...";
+        cin.ignore();
+        cin.get();
+    }
+        return 0;
 }
