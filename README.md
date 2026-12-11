@@ -177,10 +177,9 @@ Huffman-File-Compression/
 ├── output.txt
 │
 ├── screenshots/
-│   ├── compression.png
-│   ├── statistics.png
-│   ├── decompression.png
-│   └── file-comparison.png
+│   ├── compression.PNG
+│   ├── statistics.PNG
+│   └── decompression.PNG
 │
 └── README.md
 ```
@@ -231,7 +230,7 @@ Enter Your Choice:
 
 <!-- Add compression screenshot here -->
 
-![File Compression](screenshots/compression.png)
+![File Compression](screenshots/compression.PNG)
 
 *Figure 1: Code::Blocks console showing file selection and successful compression.*
 
@@ -250,7 +249,7 @@ The application displays:
 
 <!-- Add compression statistics screenshot here -->
 
-![Compression Statistics](screenshots/statistics.png)
+![Compression Statistics](screenshots/statistics.PNG)
 
 *Figure 2: Console displaying original size, compressed size, compression ratio, and space saved.*
 
@@ -267,7 +266,7 @@ The application displays:
 
 <!-- Add decompression screenshot here -->
 
-![File Decompression](screenshots/decompression.png)
+![File Decompression](screenshots/decompression.PNG)
 
 *Figure 3: Code::Blocks console displaying successful decompression.*
 
